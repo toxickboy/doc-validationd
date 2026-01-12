@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+python-multipart
+langchain
+langchain-openai
+pydantic
+python-dotenv
+pymupdf
+# pillow is used for image manipulation if needed, usually installed by dependencies but good to be explicit
+Pillow
+pydantic-settings
